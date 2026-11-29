@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/iconImageView"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/ic_tile"
+            android:contentDescription="@string/app_name"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/titleTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_title"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/messageTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_message"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:textColor="#888888"
+            android:layout_marginTop="4dp"/>
+
+        <!-- WhatsApp Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WhatsApp"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#25D366"
+            android:layout_marginTop="28dp"/>
+
+        <TextView
+            android:id="@+id/waStatusTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/status_wa_free"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+            android:background="@drawable/status_background"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/waToggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/button_wa_block"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            app:cornerRadius="12dp"/>
+
+        <!-- WhatsApp Business Section -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WhatsApp Business"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#128C7E"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/bizStatusTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/status_biz_free"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+            android:background="@drawable/status_background"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/bizToggleButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/button_biz_block"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="#128C7E"/>
+
+        <TextView
+            android:id="@+id/setupTileTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/setup_tile"
+            android:textSize="12sp"
+            android:textColor="#999999"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

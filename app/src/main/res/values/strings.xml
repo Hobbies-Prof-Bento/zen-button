@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zen Button</string>
+
+    <string name="tile_wa_label">Zen WhatsApp</string>
+    <string name="tile_wa_active">WA Bloqueado</string>
+    <string name="tile_wa_inactive">WA Livre</string>
+
+    <string name="tile_biz_label">Zen WA Business</string>
+    <string name="tile_biz_active">Biz Bloqueado</string>
+    <string name="tile_biz_inactive">Biz Livre</string>
+
+    <string name="welcome_title">Zen Button</string>
+    <string name="welcome_message">Corte a internet do WhatsApp com um toque.\nNenhuma mensagem chega, nenhuma notificação aparece.\n\nControle WhatsApp e Business separadamente.</string>
+
+    <string name="status_wa_blocked">WhatsApp BLOQUEADO</string>
+    <string name="status_wa_free">WhatsApp livre</string>
+    <string name="status_biz_blocked">Business BLOQUEADO</string>
+    <string name="status_biz_free">Business livre</string>
+
+    <string name="button_wa_block">Bloquear WhatsApp</string>
+    <string name="button_wa_unblock">Liberar WhatsApp</string>
+    <string name="button_biz_block">Bloquear Business</string>
+    <string name="button_biz_unblock">Liberar Business</string>
+
+    <string name="setup_tile">Dica: Adicione os atalhos ao painel rápido\n1. Arraste o painel de notificações para baixo\n2. Toque no ícone de editar (lápis)\n3. Adicione \"Zen WhatsApp\" e/ou \"Zen WA Business\"</string>
+</resources>

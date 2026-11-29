@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Zen Button</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
+        h1 { color: #4CAF50; }
+        h2 { color: #555; margin-top: 2em; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #4CAF50; color: white; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        hr { margin: 2em 0; border: none; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy - Zen Button</h1>
+    <p><strong>Last updated:</strong> March 2026</p>
+
+    <h2>Overview</h2>
+    <p>Zen Button is a simple utility app that allows you to temporarily block WhatsApp's internet access on your Android device. The app operates entirely on your device and does not collect, store, transmit, or share any personal data.</p>
+
+    <h2>Data Collection</h2>
+    <p><strong>Zen Button does not collect any data.</strong> Specifically:</p>
+    <ul>
+        <li>No personal information is collected</li>
+        <li>No usage analytics or telemetry</li>
+        <li>No crash reports sent externally</li>
+        <li>No advertising or tracking SDKs</li>
+        <li>No network requests to external servers</li>
+        <li>No user accounts or registration</li>
+    </ul>
+
+    <h2>VPN Service</h2>
+    <p>Zen Button uses Android's VpnService API to create a <strong>local VPN</strong> on your device. This VPN:</p>
+    <ul>
+        <li>Operates entirely on your device</li>
+        <li>Does not route traffic through any external server</li>
+        <li>Only affects WhatsApp's network access</li>
+        <li>Does not inspect, log, modify, or store any network traffic</li>
+        <li>Is used solely to block WhatsApp from connecting to the internet when activated by the user</li>
+    </ul>
+    <p>No data passes through any server. The VPN tunnel is local and discards all traffic routed through it.</p>
+
+    <h2>Foreground Service</h2>
+    <p>The app uses a foreground service (with a visible notification) solely to maintain the local VPN while WhatsApp blocking is active. This notification allows the user to see the current status and disable the block at any time.</p>
+
+    <h2>Permissions</h2>
+    <table>
+        <tr><th>Permission</th><th>Purpose</th></tr>
+        <tr><td><code>FOREGROUND_SERVICE</code></td><td>Required to run the VPN as a foreground service</td></tr>
+        <tr><td><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>Required by Android 14+ for VPN foreground services</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>Required by Android 13+ to show the VPN status notification</td></tr>
+    </table>
+
+    <h2>Data Storage</h2>
+    <p>The only data stored on your device is a single boolean preference indicating whether blocking is currently active. This is stored in the app's private SharedPreferences and is not accessible to other apps.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>Zen Button does not use any third-party services, SDKs, or libraries that collect data. The only dependencies are standard Android libraries (AndroidX, Material Components).</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Zen Button does not collect any data from anyone, including children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If this policy is updated, the changes will be posted here with an updated date.</p>
+
+    <h2>Contact</h2>
+    <p>If you have questions about this privacy policy, contact:</p>
+    <ul>
+        <li><strong>Developer:</strong> MetaBee</li>
+        <li><strong>Email:</strong> contato@metabee.tec.br</li>
+    </ul>
+
+    <hr>
+    <p><em>This app is open source and its code can be inspected to verify these claims.</em></p>
+</body>
+</html>

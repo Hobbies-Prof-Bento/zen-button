@@ -1,0 +1,41 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+.gradle/
+build/
+.navigation/
+captures/
+output.json
+*.log
+*.keystore
+*.jks
+
+# Screenshots e vídeos de teste (pesados, não versionar)
+screenshots/
+screenshot-*.png
+feature-graphic-*.png
+screenshot-tablet*.png
+store-icon-*.png
+*.mp4
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Senhas de assinatura
+keystore.properties
