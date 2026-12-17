@@ -39,3 +39,7 @@ desktop.ini
 
 # Senhas de assinatura
 keystore.properties
+
+# Notas internas (só local)
+DEVNOTES.txt
+CLAUDE.md

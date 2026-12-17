@@ -37,7 +37,13 @@ class WhatsAppBusinessTileService : TileService() {
             val intent = Intent(this, MainActivity::class.java).apply {
                 flags = Intent.FLAG_ACTIVITY_NEW_TASK
             }
-            startActivityAndCollapse(intent)
+            // Android 14+: a versão com Intent lança exceção; usar PendingIntent
+            if (android.os.Build.VERSION.SDK_INT >= 34) {
+                startActivityAndCollapse(android.app.PendingIntent.getActivity(this, 0, intent,
+                    android.app.PendingIntent.FLAG_IMMUTABLE or android.app.PendingIntent.FLAG_UPDATE_CURRENT))
+            } else {
+                @Suppress("DEPRECATION") startActivityAndCollapse(intent)
+            }
         } catch (_: Exception) {}
     }
 

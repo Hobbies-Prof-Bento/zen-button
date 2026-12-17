@@ -5,26 +5,28 @@ plugins {
 
 android {
     namespace 'com.metabee.zenbutton'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.metabee.zenbutton"
         minSdk 24
-        targetSdk 35
-        versionCode 4
-        versionName "1.0.3"
+        targetSdk 36
+        versionCode 5
+        versionName "1.0.4"
     }
 
     signingConfigs {
         release {
-            // Senhas ficam em keystore.properties (fora do Git). Veja COMO_PUBLICAR_GOOGLE_PLAY.md
+            // Senhas NUNCA no código. Vêm de keystore.properties (fora do Git)
+            // ou das variáveis de ambiente ZEN_STORE_PASSWORD / ZEN_KEY_ALIAS / ZEN_KEY_PASSWORD.
+            // Veja COMO_PUBLICAR_GOOGLE_PLAY.md
             def props = new Properties()
             def f = rootProject.file("keystore.properties")
             if (f.exists()) { f.withInputStream { props.load(it) } }
             storeFile file("../zen-button-release.keystore")
-            storePassword props.getProperty("storePassword", "")
-            keyAlias props.getProperty("keyAlias", "zen-button")
-            keyPassword props.getProperty("keyPassword", "")
+            storePassword props.getProperty("storePassword", System.getenv("ZEN_STORE_PASSWORD") ?: "")
+            keyAlias props.getProperty("keyAlias", System.getenv("ZEN_KEY_ALIAS") ?: "zen-button")
+            keyPassword props.getProperty("keyPassword", System.getenv("ZEN_KEY_PASSWORD") ?: "")
         }
     }
 
